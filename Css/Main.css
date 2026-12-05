@@ -1,0 +1,259 @@
+@font-face {
+	font-family:						'headlineFont';
+	src:								url('../Font/julieta-ulanovsky_montserrat/Montserrat-Regular.ttf');	
+	src:								local('Montserrat-Bold'), url('../Font/julieta-ulanovsky_montserrat/Montserrat-Regular.ttf') format('truetype');
+}
+
+@font-face {
+		    							font-family: monoCurLoad;
+									    src: url('../Font/monoCurLoad.ttf');	
+									    src: local('monoCurLoad'), url('../Font/monoCurLoad.ttf') format('truetype');
+}
+
+/* <<<=== BASIC STYLES ===>>> */
+
+html, body {
+	background: 						url(../Image/Graphic/psychologicke-poradenstvi-diagnostika-terapie-zuzana-hrochova.png);
+	font-family: 						'Verdana', 'DejaVu Sans', 'Arial';
+	margin:								0;
+	padding:							0;
+	height:								100%;
+}
+
+#page-width {
+	width:								960px; 
+	margin:								0 auto;
+	height:								100%;
+}
+
+#main-header {
+	width:								100%;
+	height:								170px;
+	padding:							0 0 0 0;
+}
+
+h1, #main-headline {
+	margin:								0 0 0 0;
+	text-align:							center;
+	font-size:							35px;
+	color:								#993300;
+	font-family:						'monoCurLoad';
+}
+
+#main-headline {
+	padding-top:						10px;
+}
+
+#main-headline-name {
+	margin:								0 0 20px 0;
+	display:							block;
+	color:								#993300;
+	font-size:							24px;
+}
+
+h2 {
+	text-align:							center;
+	font-size:							22px;
+}
+
+#main-menu-items {
+	margin:								0 0 0 260px;
+}
+
+.main-menu-item {
+	margin:								0 20px 0 20px;
+	display:							inline-block;
+}
+
+#homepage-photo {
+	width:								100%;
+	text-align:							center;
+}
+
+#main-column {
+}
+
+#main-footer {
+	position:							absolute;
+	left:								0px;
+	bottom:								0;
+	width:								645px;
+}
+
+#main-content {
+	color:								#993300;	
+}
+
+a {
+	text-decoration:						none;
+	color:								#990000;	
+}
+
+#main-content a {
+	font-style:								italic;
+}
+
+dl#poradenstvi {
+    text-align:								center;
+}
+
+dl#poradenstvi a {
+	display:block;
+	margin:									5px 0 0 0;
+	font-style:								normal;
+	color:									#993300;
+}
+
+#podnabidka-poradenstvi {
+	text-align:							center;
+}
+
+a.otazka-ke-kurzu {
+    display:								block;
+}
+
+.profile-images {
+	text-align:								center;
+}
+
+.profile-image {
+	margin:									2.5px;
+	vertical-align:							middle;
+	display:								inline-block;
+    border: 								7px solid #fffa8f;
+    -webkit-border-radius: 5px 5px;
+    -o-border-radius: 5px 5px;
+    -moz-border-radius: 5px 5px; 
+    border-radius: 5px 5px;
+}
+
+.profile-menu {
+	margin:									10px 0 0 0;
+	text-align:								center;
+}
+
+a.fancybox {
+	display:block;
+}
+
+a.fancybox img {
+	display:block;
+}
+
+a.profile-menu-item {
+	margin:									5px;
+	display:								inline-block;
+}
+
+#contact-map {
+	display:block;
+	margin:									0 0 0 110px;
+}
+
+#mapa {
+	display:block;
+	text-align:center;
+	width:700px;
+    border: 								7px solid #fffa8f;
+    -webkit-border-radius: 5px 5px;
+    -o-border-radius: 5px 5px;
+    -moz-border-radius: 5px 5px; 
+    border-radius: 5px 5px;
+}
+
+#mapa iframe {
+	display:block;
+}
+
+.first {
+	margin:									0 20px 0 0;
+}
+
+div.courses-order {
+	text-align: center;
+}
+
+form#order-form {
+	width: 450px;
+	margin: 0 0 50px -150px;
+	display: inline-block;
+	text-align: center;
+}
+
+/* #### Form Base ### */
+
+div.error-message {
+	text-align: center;
+}
+
+ul.form-error-list {
+	width: 170px;
+	display: inline-block;
+}
+
+ul.form-error-list li {
+	font-weight: bold;
+	font-style: italic;
+	text-align: left;
+	color: red;
+}
+
+div.form-element {
+	margin: 10px 0 0 0;
+}
+
+span.form-label {
+	width: 230px;
+	display: inline-block;
+	text-align: right;	
+}
+
+textarea {
+	width: 192px;
+	display: inline-block;
+}
+
+select {
+	width: 200px;
+	height: 30px;
+}
+
+input[type="submit"] {
+	margin: 0 0 0 350px;
+}
+
+/* ### Command classes ### */
+
+.vertical-top {
+	vertical-align: top;
+}
+
+span.small-font {
+	font-size: 13px;
+}
+
+div.margin-top {
+	margin-top: 20px;
+}
+
+/* Responsive layout: desktop styles remain unchanged above 960px. */
+@media screen and (max-width: 960px) {
+    #page-width { width: 100%; height: auto; min-height: 100%; box-sizing: border-box; padding: 0 15px; }
+    #main-header { height: auto; }
+    h1, #main-headline { font-size: 28px; }
+    #main-headline-name { font-size: 22px; }
+    #main-menu-items { margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; }
+    .main-menu-item, .main-menu-item.first { margin: 0; }
+    .main-menu-item a { display: block; padding: 10px 0; }
+    #main-content { font-size: 16px; line-height: 1.5; overflow-wrap: break-word; }
+    #main-content img { max-width: 100%; height: auto; }
+    #main-footer { position: static; width: 100%; }
+    #contact-map { margin: 0; }
+    #mapa { width: 100%; box-sizing: border-box; }
+    #mapa iframe { width: 100%; }
+}
+@media screen and (max-width: 480px) {
+    h1, #main-headline { font-size: 25px; }
+    #main-headline-name { font-size: 20px; }
+    #main-menu-items { gap: 4px 16px; }
+}
