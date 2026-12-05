@@ -249,11 +249,17 @@ div.margin-top {
     #main-content img { max-width: 100%; height: auto; }
     #main-footer { position: static; width: 100%; }
     #contact-map { margin: 0; }
-    #mapa { width: 100%; box-sizing: border-box; }
+    #mapa { width: 100% !important; box-sizing: border-box; }
     #mapa iframe { width: 100%; }
 }
 @media screen and (max-width: 480px) {
     h1, #main-headline { font-size: 25px; }
     #main-headline-name { font-size: 20px; }
     #main-menu-items { gap: 4px 16px; }
+}
+
+@media screen and (max-width: 960px) {
+    #main-content > div[style*="margin-left: 110px"] { margin-left: 0 !important; }
+    #main-content table { max-width: 100%; table-layout: fixed; }
+    #main-content .profile-image { max-width: 100%; box-sizing: border-box; }
 }
