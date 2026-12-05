@@ -259,7 +259,10 @@ div.margin-top {
 }
 
 @media screen and (max-width: 960px) {
-    #main-content > div[style*="margin-left: 110px"] { margin-left: 0 !important; }
+    #main-content div[style*="margin-left: 110px"] { margin-left: 0 !important; }
+    #main-content { padding-bottom: 40px; }
+    #main-content ul { padding-left: 24px; }
+    #main-content ul > ul { padding-left: 0; }
     #main-content table { max-width: 100%; table-layout: fixed; }
     #main-content .profile-image { max-width: 100%; box-sizing: border-box; }
 }
